@@ -1,0 +1,20 @@
+{
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "metrics": {
+    "accuracy": 0.9939024390243902,
+    "f1_score": 0.993920972644377,
+    "roc_auc": 0.9998884592504462
+  },
+  "model_type": "XGBClassifier",
+  "scaler": "StandardScaler"
+}
